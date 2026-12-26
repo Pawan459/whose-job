@@ -1,21 +1,23 @@
-MIT License
+Copyright (c) 2026 Pawan Yadav, Unicraft. All rights reserved.
 
-Copyright (c) 2026 Pawan Yadav
+This repository (its texts, jobs, code, prompts, measurements and raw runs, the "Work") is shown for one purpose: the
+review of our application to Anthropic's External Researcher Access Program. It is not open source.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Allowed. Anthropic, and the people it asks to review the application, may read, copy and run the Work for that review,
+   with any tools they choose, AI tools included.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Everyone else, person, company or machine, needs our written permission first. Without it you may not
+   a. copy, download, run, change, translate, publish, pass on or sell the Work or any part of it;
+   b. use it in a product, service, study, benchmark or data set;
+   c. let an AI agent, crawler, scraper or other automated program read, collect, summarise or act on it;
+   d. use it to train, tune, test or prompt a model.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. No other licence is granted, by this file, by access to the repository or by silence. Rights that the law or GitHub's
+   Terms of Service give and that cannot be excluded, such as viewing this page on GitHub, stay as they are.
+
+4. These terms apply to this version of the repository and every later one.
+
+5. The Work is provided "as is", without warranty of any kind. As far as the law allows, we are not liable for any damage
+   from it.
+
+To ask for permission, open an issue in this repository that says who you are and what you want to use it for.
