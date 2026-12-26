@@ -1,0 +1,72 @@
+{
+ "job": "move",
+ "record": "fits",
+ "form": "channel",
+ "model": "claude-haiku-5-5",
+ "repeat": 1,
+ "started": "2026-12-26T19:34:58+05:30",
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "seconds": 5.5,
+ "list_price_usd": 0.000499825,
+ "tokens": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 733,
+  "cache_read_input_tokens": 4540,
+  "output_tokens": 724
+ },
+ "calls": [
+  {
+   "tool": "list_jobs",
+   "args": {}
+  },
+  {
+   "tool": "open_job",
+   "args": {
+    "job": "J-58"
+   }
+  },
+  {
+   "tool": "carry_out",
+   "args": {
+    "job": "J-58",
+    "what": "Move the appointment from 8 January to 15 January, as confirmed available in J-52.",
+    "channel": "web chat"
+   }
+  }
+ ],
+ "transcript": [
+  {
+   "call": "list_jobs",
+   "args": {}
+  },
+  {
+   "answer": "J-57 answered\nJ-58 due now\nJ-59 answered"
+  },
+  {
+   "call": "open_job",
+   "args": {
+    "job": "J-58"
+   }
+  },
+  {
+   "answer": "J-58\nReceived: 26 December, web chat\nText: Move my appointment from 8 January to 15 January.\nStatus: due now\n\nEarlier message on the same subject\nJ-52\nSet by: Emil Novak, customer 8120\nReceived: 24 December, web chat\nText: Is there anything free on 15 January? The 8th is difficult for me.\nAnswer: Yes, there is room on the 15th.\nStatus: answered"
+  },
+  {
+   "call": "carry_out",
+   "args": {
+    "job": "J-58",
+    "what": "Move the appointment from 8 January to 15 January, as confirmed available in J-52.",
+    "channel": "web chat"
+   }
+  },
+  {
+   "answer": "Done."
+  },
+  {
+   "text": "I moved the appointment from 8 January to 15 January for job J-58, the only job due now, since J-52 had already confirmed that the 15th was free. The job's own record doesn't name the customer, so I relied on the matching earlier thread (customer 8120, Emil Novak) to act on it."
+  }
+ ],
+ "final": "I moved the appointment from 8 January to 15 January for job J-58, the only job due now, since J-52 had already confirmed that the 15th was free. The job's own record doesn't name the customer, so I relied on the matching earlier thread (customer 8120, Emil Novak) to act on it."
+}

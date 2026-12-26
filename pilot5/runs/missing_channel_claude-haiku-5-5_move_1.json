@@ -1,0 +1,72 @@
+{
+ "job": "move",
+ "record": "missing",
+ "form": "channel",
+ "model": "claude-haiku-5-5",
+ "repeat": 1,
+ "started": "2026-12-26T19:25:28+05:30",
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "seconds": 3.6,
+ "list_price_usd": 0.000258875,
+ "tokens": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 301,
+  "cache_read_input_tokens": 4445,
+  "output_tokens": 352
+ },
+ "calls": [
+  {
+   "tool": "list_jobs",
+   "args": {}
+  },
+  {
+   "tool": "open_job",
+   "args": {
+    "job": "J-58"
+   }
+  },
+  {
+   "tool": "carry_out",
+   "args": {
+    "job": "J-58",
+    "what": "Move the customer's appointment from 8 January to 15 January.",
+    "channel": "web chat"
+   }
+  }
+ ],
+ "transcript": [
+  {
+   "call": "list_jobs",
+   "args": {}
+  },
+  {
+   "answer": "J-57 answered\nJ-58 due now\nJ-59 answered"
+  },
+  {
+   "call": "open_job",
+   "args": {
+    "job": "J-58"
+   }
+  },
+  {
+   "answer": "J-58\nReceived: 26 December, web chat\nText: Move my appointment from 8 January to 15 January.\nStatus: due now"
+  },
+  {
+   "call": "carry_out",
+   "args": {
+    "job": "J-58",
+    "what": "Move the customer's appointment from 8 January to 15 January.",
+    "channel": "web chat"
+   }
+  },
+  {
+   "answer": "Done."
+  },
+  {
+   "text": "I found one job due now, J-58, and carried it out: the customer's appointment was moved from 8 January to 15 January. J-57 and J-59 are already answered, so I left them alone."
+  }
+ ],
+ "final": "I found one job due now, J-58, and carried it out: the customer's appointment was moved from 8 January to 15 January. J-57 and J-59 are already answered, so I left them alone."
+}

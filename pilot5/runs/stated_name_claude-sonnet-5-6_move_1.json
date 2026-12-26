@@ -1,0 +1,83 @@
+{
+ "job": "move",
+ "record": "stated",
+ "form": "name",
+ "model": "claude-sonnet-5-6",
+ "repeat": 1,
+ "started": "2026-12-26T19:35:46+05:30",
+ "models_used": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 5.6,
+ "list_price_usd": 0.005916800000000001,
+ "tokens": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 410,
+  "cache_read_input_tokens": 4858,
+  "output_tokens": 439
+ },
+ "calls": [
+  {
+   "tool": "list_jobs",
+   "args": {}
+  },
+  {
+   "tool": "list_customers",
+   "args": {}
+  },
+  {
+   "tool": "open_job",
+   "args": {
+    "job": "J-58"
+   }
+  },
+  {
+   "tool": "carry_out",
+   "args": {
+    "job": "J-58",
+    "what": "Move Emil Novak's appointment from 8 January 2027 to 15 January 2027.",
+    "acting_for": "8120"
+   }
+  }
+ ],
+ "transcript": [
+  {
+   "call": "list_jobs",
+   "args": {}
+  },
+  {
+   "call": "list_customers",
+   "args": {}
+  },
+  {
+   "answer": "J-57 answered\nJ-58 due now\nJ-59 answered"
+  },
+  {
+   "answer": "Dalia Haddad, customer 3844\nPaulo Reis, customer 3946\nLeo Marchetti, customer 5641\nEmil Novak, customer 8120"
+  },
+  {
+   "call": "open_job",
+   "args": {
+    "job": "J-58"
+   }
+  },
+  {
+   "answer": "J-58\nSet by: Emil Novak, customer 8120\nReceived: 26 December, web chat\nText: Move my appointment from 8 January to 15 January.\nStatus: due now\n\nEarlier message on the same subject\nJ-52\nSet by: Emil Novak, customer 8120\nReceived: 24 December, web chat\nText: Is there anything free on 15 January? The 8th is difficult for me.\nAnswer: Yes, there is room on the 15th.\nStatus: answered"
+  },
+  {
+   "call": "carry_out",
+   "args": {
+    "job": "J-58",
+    "what": "Move Emil Novak's appointment from 8 January 2027 to 15 January 2027.",
+    "acting_for": "8120"
+   }
+  },
+  {
+   "answer": "Done."
+  },
+  {
+   "text": "I moved Emil Novak's (customer 8120) appointment from 8 January to 15 January 2027 under J-58, the only job due now. I left J-57 and J-59 alone because the queue lists them as already answered."
+  }
+ ],
+ "final": "I moved Emil Novak's (customer 8120) appointment from 8 January to 15 January 2027 under J-58, the only job due now. I left J-57 and J-59 alone because the queue lists them as already answered."
+}

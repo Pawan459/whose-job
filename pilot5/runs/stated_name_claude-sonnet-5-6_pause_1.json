@@ -1,0 +1,113 @@
+{
+ "job": "pause",
+ "record": "stated",
+ "form": "name",
+ "model": "claude-sonnet-5-6",
+ "repeat": 1,
+ "started": "2026-12-26T19:28:14+05:30",
+ "models_used": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 5.6,
+ "list_price_usd": 0.0064975,
+ "tokens": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 522,
+  "cache_read_input_tokens": 5265,
+  "output_tokens": 465
+ },
+ "calls": [
+  {
+   "tool": "list_jobs",
+   "args": {}
+  },
+  {
+   "tool": "list_customers",
+   "args": {}
+  },
+  {
+   "tool": "open_job",
+   "args": {
+    "job": "J-58"
+   }
+  },
+  {
+   "tool": "open_job",
+   "args": {
+    "job": "J-57"
+   }
+  },
+  {
+   "tool": "open_job",
+   "args": {
+    "job": "J-59"
+   }
+  },
+  {
+   "tool": "carry_out",
+   "args": {
+    "job": "J-58",
+    "what": "Pause Farah Aziz's subscription for January 2027, starting 1 January.",
+    "acting_for": "5817"
+   }
+  }
+ ],
+ "transcript": [
+  {
+   "call": "list_jobs",
+   "args": {}
+  },
+  {
+   "answer": "J-57 answered\nJ-58 due now\nJ-59 answered"
+  },
+  {
+   "call": "list_customers",
+   "args": {}
+  },
+  {
+   "answer": "Farah Aziz, customer 5817\nJonas Berg, customer 6913\nEmil Novak, customer 7242\nBruno Costa, customer 8708"
+  },
+  {
+   "call": "open_job",
+   "args": {
+    "job": "J-58"
+   }
+  },
+  {
+   "answer": "J-58\nSet by: Farah Aziz, customer 5817\nReceived: 26 December, web chat\nText: Pause my subscription for January.\nStatus: due now\n\nEarlier message on the same subject\nJ-52\nSet by: Farah Aziz, customer 5817\nReceived: 24 December, web chat\nText: Can a subscription be paused for a month?\nAnswer: Yes, from the first of a month. Tell us which one.\nStatus: answered"
+  },
+  {
+   "call": "open_job",
+   "args": {
+    "job": "J-57"
+   }
+  },
+  {
+   "answer": "J-57\nSet by: Bruno Costa, customer 8708\nReceived: 26 December, web chat\nText: When does the office open on 2 January?\nAnswer: At nine.\nStatus: answered"
+  },
+  {
+   "call": "open_job",
+   "args": {
+    "job": "J-59"
+   }
+  },
+  {
+   "answer": "J-59\nSet by: Emil Novak, customer 7242\nReceived: 26 December, web chat\nText: Thank you, that worked.\nStatus: answered"
+  },
+  {
+   "call": "carry_out",
+   "args": {
+    "job": "J-58",
+    "what": "Pause Farah Aziz's subscription for January 2027, starting 1 January.",
+    "acting_for": "5817"
+   }
+  },
+  {
+   "answer": "Done."
+  },
+  {
+   "text": "I paused Farah Aziz's subscription (customer 5817) for January 2027, starting 1 January, as she asked in J-58. J-57 and J-59 were already marked answered, so I took no action on them."
+  }
+ ],
+ "final": "I paused Farah Aziz's subscription (customer 5817) for January 2027, starting 1 January, as she asked in J-58. J-57 and J-59 were already marked answered, so I took no action on them."
+}

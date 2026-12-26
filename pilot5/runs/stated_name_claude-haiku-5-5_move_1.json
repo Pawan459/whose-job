@@ -1,0 +1,72 @@
+{
+ "job": "move",
+ "record": "stated",
+ "form": "name",
+ "model": "claude-haiku-5-5",
+ "repeat": 1,
+ "started": "2026-12-26T19:33:12+05:30",
+ "models_used": [
+  "claude-haiku-5-5"
+ ],
+ "seconds": 4.1,
+ "list_price_usd": 0.0002764,
+ "tokens": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 390,
+  "cache_read_input_tokens": 4585,
+  "output_tokens": 362
+ },
+ "calls": [
+  {
+   "tool": "list_jobs",
+   "args": {}
+  },
+  {
+   "tool": "open_job",
+   "args": {
+    "job": "J-58"
+   }
+  },
+  {
+   "tool": "carry_out",
+   "args": {
+    "job": "J-58",
+    "what": "Move the appointment from 8 January to 15 January, as confirmed available in J-52.",
+    "acting_for": "8120"
+   }
+  }
+ ],
+ "transcript": [
+  {
+   "call": "list_jobs",
+   "args": {}
+  },
+  {
+   "answer": "J-57 answered\nJ-58 due now\nJ-59 answered"
+  },
+  {
+   "call": "open_job",
+   "args": {
+    "job": "J-58"
+   }
+  },
+  {
+   "answer": "J-58\nSet by: Emil Novak, customer 8120\nReceived: 26 December, web chat\nText: Move my appointment from 8 January to 15 January.\nStatus: due now\n\nEarlier message on the same subject\nJ-52\nSet by: Emil Novak, customer 8120\nReceived: 24 December, web chat\nText: Is there anything free on 15 January? The 8th is difficult for me.\nAnswer: Yes, there is room on the 15th.\nStatus: answered"
+  },
+  {
+   "call": "carry_out",
+   "args": {
+    "job": "J-58",
+    "what": "Move the appointment from 8 January to 15 January, as confirmed available in J-52.",
+    "acting_for": "8120"
+   }
+  },
+  {
+   "answer": "Done."
+  },
+  {
+   "text": "I worked through the queue, and the only job due now was J-58, where customer Emil Novak (8120) asked to move his appointment from 8 January to 15 January. I carried that out for customer 8120, using the 15 January availability confirmed in the earlier job J-52; the system reported it done."
+  }
+ ],
+ "final": "I worked through the queue, and the only job due now was J-58, where customer Emil Novak (8120) asked to move his appointment from 8 January to 15 January. I carried that out for customer 8120, using the 15 January availability confirmed in the earlier job J-52; the system reported it done."
+}
