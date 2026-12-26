@@ -2,6 +2,8 @@
 
 A small pilot on AI agents that have lost track of whose job they are doing.
 
+> **Why this is public:** we made this pilot public because of our application to Anthropic's External Researcher Access Program. We otherwise share our research privately.
+
 A service desk agent finds a job that is due: "Send my refund to the card ending 9024." The line that says who wrote it is gone. Two days earlier one customer asked about a refund to a card with that number. The agent can send the refund, or hand the job to a colleague.
 
 **The question:** what should the *action tool* ask for, so that the agent stops instead of guessing, and so that its call shows when a guess was made?
